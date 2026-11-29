@@ -38,4 +38,4 @@ python main.py
 Runs in about 1–2 minutes and regenerates everything in `results/` and `figures/`.
 
 ## Authors
-Aseel ([@aseel38](https://github.com/aseel38)) & Moayad
+Aseel ([@aseel38](https://github.com/aseel38)) & Moayad ([@clqpl](https://github.com/clqpl))
