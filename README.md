@@ -17,25 +17,38 @@ Breast cancer diagnosis (benign vs. malignant) on the **Breast Cancer Wisconsin 
 
 ## Project structure
 ```
-data_prep.py            # load, split, scale (DataPreparer class)
-tuning.py               # shared validation grid search
-logistic_regression.py  # LogisticRegressionModel
-knn.py                  # KNNModel
-svm.py                  # SVMModel
-random_forest.py        # RandomForestModel
-evaluate.py             # metrics and figures
-main.py                 # runs everything
-results/                # CSV/JSON outputs
-figures/                # PNG figures
+data/breast_cancer.csv      # the dataset: 569 samples, 30 features, target (1 = malignant, 0 = benign)
+
+logistic_regression.ipynb   # notebook: Logistic Regression (load, split, scale, tune, test)
+knn.ipynb                   # notebook: k-Nearest Neighbors
+svm.ipynb                   # notebook: Support Vector Machine
+random_forest.ipynb         # notebook: Random Forest
+comparison.ipynb            # notebook: compares the four models (tables, confusion matrices, charts)
+
+data_prep.py                # same pipeline as Python scripts: load, split, scale (DataPreparer class)
+tuning.py                   # shared validation grid search
+logistic_regression.py      # LogisticRegressionModel
+knn.py                      # KNNModel
+svm.py                      # SVMModel
+random_forest.py            # RandomForestModel
+evaluate.py                 # metrics and figures
+main.py                     # runs everything
+
+results/                    # CSV/JSON outputs
+figures/                    # PNG figures
 ```
 Every model class has the same interface: `tune()`, `fit()`, `predict()`.
 
 ## How to run
 ```bash
 pip install -r requirements.txt
-python main.py
 ```
-Runs in about 1–2 minutes and regenerates everything in `results/` and `figures/`.
+**Notebooks:** open them in Jupyter and run, in this order: `logistic_regression.ipynb`, `knn.ipynb`,
+`svm.ipynb`, `random_forest.ipynb`, then `comparison.ipynb` (it reads the results the other four save).
+
+**Scripts:** `python main.py` runs the whole pipeline in about 1–2 minutes.
+
+Both give identical results (`random_state = 42` everywhere).
 
 ## Authors
-Aseel ([@aseel38](https://github.com/aseel38)) & Moayad ([@clqpl](https://github.com/clqpl))
+Aseel ([@aseel38](https://github.com/aseel38)) & Moayad
