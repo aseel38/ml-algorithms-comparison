@@ -1,0 +1,26 @@
+{
+  "name": "k-Nearest Neighbors",
+  "best_params": {
+    "n_neighbors": 1,
+    "weights": "uniform",
+    "metric": "euclidean"
+  },
+  "n_configurations": 36,
+  "metrics": {
+    "Accuracy": 0.9186046511627907,
+    "Precision": 0.9032258064516129,
+    "Recall": 0.875,
+    "Specificity": 0.9444444444444444,
+    "F1-score": 0.8888888888888888
+  },
+  "confusion_matrix": [
+    [
+      51,
+      3
+    ],
+    [
+      4,
+      28
+    ]
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "name": "Logistic Regression",
+  "best_params": {
+    "C": 0.1,
+    "penalty": "l2"
+  },
+  "n_configurations": 12,
+  "metrics": {
+    "Accuracy": 1.0,
+    "Precision": 1.0,
+    "Recall": 1.0,
+    "Specificity": 1.0,
+    "F1-score": 1.0
+  },
+  "confusion_matrix": [
+    [
+      54,
+      0
+    ],
+    [
+      0,
+      32
+    ]
+  ]
+}

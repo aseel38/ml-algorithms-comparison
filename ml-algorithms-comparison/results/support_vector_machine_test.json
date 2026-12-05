@@ -1,0 +1,26 @@
+{
+  "name": "Support Vector Machine",
+  "best_params": {
+    "C": 100,
+    "kernel": "rbf",
+    "gamma": 0.01
+  },
+  "n_configurations": 32,
+  "metrics": {
+    "Accuracy": 0.9767441860465116,
+    "Precision": 0.96875,
+    "Recall": 0.96875,
+    "Specificity": 0.9814814814814815,
+    "F1-score": 0.96875
+  },
+  "confusion_matrix": [
+    [
+      53,
+      1
+    ],
+    [
+      1,
+      31
+    ]
+  ]
+}
