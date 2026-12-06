@@ -51,4 +51,4 @@ pip install -r requirements.txt
 Both give identical results (`random_state = 42` everywhere).
 
 ## Authors
-Aseel ([@aseel38](https://github.com/aseel38)) & Moayad
+Aseel ([@aseel38](https://github.com/aseel38)) & Moayad (https://github.com/clqpl)
